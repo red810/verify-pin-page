@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify PIN</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: sans-serif;
+      padding: 40px;
+      background: #0d0d0d;
+      color: white;
+    }
+    h2 { color: #4CAF50; }
+    button {
+      padding: 12px 22px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+    button:hover { background: #45a049; }
+  </style>
+</head>
+<body>
+  <h2>Verify PIN</h2>
+  <p>Click the button below to verify your PIN and return to the app.</p>
+  
+  <button onclick="window.location='myapp://verified?pin=1234'">Get Link ✅</button>
+</body>
+</html>
